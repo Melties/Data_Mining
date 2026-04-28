@@ -1,0 +1,501 @@
+"Season","Round","Circuit","Driver","Constructor","Laps","Position","TotalPitStops","AvgPitStopTime"
+2016,1,"Albert Park Grand Prix Circuit","Jenson Button","McLaren",56,14,3,376.306333333333
+2019,10,"Silverstone Circuit","Alexander Albon","Toro Rosso",52,12,1,28.954
+2015,8,"Red Bull Ring","Roberto Merhi","Manor Marussia",68,14,1,23.926
+2022,10,"Silverstone Circuit","Pierre Gasly","AlphaTauri",26,16,2,1539.291
+2012,8,"Valencia Street Circuit","Narain Karthikeyan","HRT",56,18,3,21.36
+2012,15,"Suzuka Circuit","Jenson Button","McLaren",53,4,2,20.666
+2011,8,"Valencia Street Circuit","Nick Heidfeld","Renault",56,10,3,21.957
+2014,14,"Marina Bay Street Circuit","Lewis Hamilton","Mercedes",60,1,3,29.9153333333333
+2022,9,"Circuit Gilles Villeneuve","Daniel Ricciardo","McLaren",70,11,2,26.3849999999999
+2022,18,"Suzuka Circuit","Sebastian Vettel","Aston Martin",28,6,2,216.9325
+2024,11,"Red Bull Ring","Esteban Ocon","Alpine F1 Team",71,12,2,21.761
+2019,2,"Bahrain International Circuit","Lance Stroll","Racing Point",56,14,2,30.469
+2010,15,"Marina Bay Street Circuit","Christian Klien","HRT",31,20,0,NA
+2023,11,"Hungaroring","Lewis Hamilton","Mercedes",70,4,2,21.851
+2019,20,"AutÃ³dromo JosÃ© Carlos Pace","Kimi RÃ¤ikkÃ¶nen","Alfa Romeo",71,4,2,23.652
+2019,4,"Baku City Circuit","Pierre Gasly","Red Bull",38,17,0,NA
+2014,5,"Circuit de Barcelona-Catalunya","Valtteri Bottas","Williams",66,5,2,22.7625
+2011,19,"AutÃ³dromo JosÃ© Carlos Pace","Jaime Alguersuari","Toro Rosso",70,11,2,22.314
+2021,3,"AutÃ³dromo Internacional do Algarve","Kimi RÃ¤ikkÃ¶nen","Alfa Romeo",1,20,0,NA
+2022,17,"Marina Bay Street Circuit","Lance Stroll","Aston Martin",59,6,1,29.863
+2012,1,"Albert Park Grand Prix Circuit","Michael Schumacher","Mercedes",10,20,0,NA
+2012,4,"Bahrain International Circuit","Kamui Kobayashi","Sauber",57,13,3,24.3406666666666
+2014,10,"Hockenheimring","Nico HÃ¼lkenberg","Force India",67,7,2,19.539
+2021,4,"Circuit de Barcelona-Catalunya","Yuki Tsunoda","AlphaTauri",6,20,0,NA
+2023,6,"Circuit de Monaco","Lance Stroll","Aston Martin",53,20,1,24.656
+2019,7,"Circuit Gilles Villeneuve","Max Verstappen","Red Bull",70,5,1,23.426
+2011,17,"Buddh International Circuit","Felipe Massa","Ferrari",32,20,3,21.462
+2019,4,"Baku City Circuit","Carlos Sainz","McLaren",51,7,1,19.755
+2010,11,"Hockenheimring","Bruno Senna","HRT",63,19,0,NA
+2022,18,"Suzuka Circuit","Mick Schumacher","Haas F1 Team",28,17,2,212.7325
+2011,2,"Sepang International Circuit","Sebastian Vettel","Red Bull",56,1,3,22.4083333333333
+2022,18,"Suzuka Circuit","Max Verstappen","Red Bull",28,1,2,205.8535
+2014,12,"Circuit de Spa-Francorchamps","Romain Grosjean","Lotus F1",33,20,3,25.5543333333333
+2010,13,"Circuit de Spa-Francorchamps","Pedro de la Rosa","Sauber",44,11,0,NA
+2019,6,"Circuit de Monaco","Carlos Sainz","McLaren",78,6,1,23.795
+2015,12,"Autodromo Nazionale di Monza","Romain Grosjean","Lotus F1",1,19,0,NA
+2018,14,"Autodromo Nazionale di Monza","Valtteri Bottas","Mercedes",53,3,1,23.763
+2022,17,"Marina Bay Street Circuit","Yuki Tsunoda","AlphaTauri",34,15,1,31.293
+2011,16,"Korean International Circuit","JÃ©rÃ´me d'Ambrosio","Virgin",54,20,2,24.6585
+2012,3,"Shanghai International Circuit","Narain Karthikeyan","HRT",54,22,2,24.044
+2024,17,"Baku City Circuit","Guanyu Zhou","Sauber",51,14,1,20.52
+2022,20,"AutÃ³dromo Hermanos RodrÃ­guez","Pierre Gasly","AlphaTauri",70,11,1,29.168
+2024,20,"AutÃ³dromo Hermanos RodrÃ­guez","George Russell","Mercedes",71,5,1,22.462
+2013,7,"Circuit Gilles Villeneuve","Pastor Maldonado","Williams",68,16,3,20.2133333333333
+2015,3,"Shanghai International Circuit","Daniil Kvyat","Red Bull",15,19,0,NA
+2015,17,"AutÃ³dromo Hermanos RodrÃ­guez","Felipe Nasr","Sauber",57,17,3,23.4186666666666
+2017,19,"AutÃ³dromo JosÃ© Carlos Pace","Nico HÃ¼lkenberg","Renault",70,10,4,19.8955
+2016,20,"AutÃ³dromo JosÃ© Carlos Pace","Jolyon Palmer","Renault",20,19,2,24.7004999999999
+2011,12,"Circuit de Spa-Francorchamps","Adrian Sutil","Force India",44,7,2,21.878
+2012,2,"Sepang International Circuit","Nico HÃ¼lkenberg","Force India",56,9,3,23.5876666666666
+2017,13,"Autodromo Nazionale di Monza","Jolyon Palmer","Renault",29,20,1,31.008
+2011,8,"Valencia Street Circuit","Fernando Alonso","Ferrari",57,2,3,20.7213333333333
+2020,4,"Silverstone Circuit","Lewis Hamilton","Mercedes",52,1,1,28.805
+2019,18,"AutÃ³dromo Hermanos RodrÃ­guez","Pierre Gasly","Toro Rosso",70,9,2,22.6535
+2013,1,"Albert Park Grand Prix Circuit","Felipe Massa","Ferrari",58,4,3,21.5913333333333
+2022,3,"Albert Park Grand Prix Circuit","Daniel Ricciardo","McLaren",58,6,1,18.15
+2020,9,"Autodromo Internazionale del Mugello","Lance Stroll","Racing Point",42,13,3,493.349666666666
+2016,11,"Hungaroring","Daniel Ricciardo","Red Bull",70,3,2,22.1235
+2012,5,"Circuit de Barcelona-Catalunya","Nico Rosberg","Mercedes",66,7,3,20.2526666666666
+2024,2,"Jeddah Corniche Circuit","Esteban Ocon","Alpine F1 Team",49,13,1,22.502
+2021,6,"Baku City Circuit","Daniel Ricciardo","McLaren",51,9,3,683.413
+2024,12,"Silverstone Circuit","Fernando Alonso","Aston Martin",52,8,2,29.5135
+2011,3,"Shanghai International Circuit","Rubens Barrichello","Williams",56,13,2,21.595
+2010,2,"Albert Park Grand Prix Circuit","Mark Webber","Red Bull",58,9,0,NA
+2024,22,"Las Vegas Strip Street Circuit","Fernando Alonso","Aston Martin",50,11,2,21.407
+2010,5,"Circuit de Barcelona-Catalunya","Adrian Sutil","Force India",66,7,0,NA
+2022,14,"Circuit de Spa-Francorchamps","Lance Stroll","Aston Martin",44,11,2,23.4519999999999
+2014,16,"Sochi Autodrom","Romain Grosjean","Lotus F1",52,17,1,30.037
+2012,19,"Circuit of the Americas","Pastor Maldonado","Williams",56,9,1,22.342
+2013,14,"Korean International Circuit","Giedo van der Garde","Caterham",55,15,3,22.016
+2019,15,"Marina Bay Street Circuit","Daniil Kvyat","Toro Rosso",61,15,2,31.755
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Sergio PÃ©rez","Red Bull",1,20,0,NA
+2023,5,"Miami International Autodrome","Alexander Albon","Williams",57,14,1,22.482
+2018,9,"Red Bull Ring","Kimi RÃ¤ikkÃ¶nen","Ferrari",71,2,1,21.552
+2016,9,"Red Bull Ring","Pascal Wehrlein","Manor Marussia",70,10,4,20.6892499999999
+2010,1,"Bahrain International Circuit","SÃ©bastien Buemi","Toro Rosso",46,16,0,NA
+2022,20,"AutÃ³dromo Hermanos RodrÃ­guez","Yuki Tsunoda","AlphaTauri",50,20,1,22.468
+2018,18,"Circuit of the Americas","Carlos Sainz","Renault",56,7,1,29.319
+2017,14,"Marina Bay Street Circuit","Valtteri Bottas","Mercedes",58,3,4,27.583
+2022,19,"Circuit of the Americas","Sebastian Vettel","Aston Martin",56,8,2,31.232
+2012,4,"Bahrain International Circuit","Mark Webber","Red Bull",57,4,3,22.1966666666666
+2010,4,"Shanghai International Circuit","Michael Schumacher","Mercedes",56,10,0,NA
+2024,5,"Shanghai International Circuit","Charles Leclerc","Ferrari",56,4,1,22.36
+2024,3,"Albert Park Grand Prix Circuit","Oscar Piastri","McLaren",58,4,2,18.053
+2012,1,"Albert Park Grand Prix Circuit","Sebastian Vettel","Red Bull",58,2,2,24.1935
+2020,7,"Circuit de Spa-Francorchamps","Daniel Ricciardo","Renault",44,4,1,23.586
+2023,12,"Circuit de Spa-Francorchamps","Fernando Alonso","Aston Martin",44,5,2,23.4414999999999
+2015,7,"Circuit Gilles Villeneuve","Daniil Kvyat","Red Bull",69,9,1,23.681
+2010,7,"Istanbul Park","Nico Rosberg","Mercedes",58,5,0,NA
+2023,9,"Red Bull Ring","Guanyu Zhou","Alfa Romeo",70,12,3,21.2503333333333
+2010,5,"Circuit de Barcelona-Catalunya","Michael Schumacher","Mercedes",66,4,0,NA
+2022,1,"Bahrain International Circuit","Sergio PÃ©rez","Red Bull",56,18,3,24.7219999999999
+2015,7,"Circuit Gilles Villeneuve","Sergio PÃ©rez","Force India",69,11,1,23.453
+2015,12,"Autodromo Nazionale di Monza","Will Stevens","Manor Marussia",51,15,1,29.382
+2010,4,"Shanghai International Circuit","Lucas di Grassi","Virgin",8,19,0,NA
+2022,5,"Miami International Autodrome","Sebastian Vettel","Aston Martin",54,17,1,19.861
+2015,7,"Circuit Gilles Villeneuve","Lewis Hamilton","Mercedes",70,1,1,23.708
+2021,9,"Red Bull Ring","Nikita Mazepin","Haas F1 Team",69,19,2,22.591
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Max Verstappen","Red Bull",71,1,3,417.978333333333
+2024,13,"Hungaroring","George Russell","Mercedes",70,8,2,21.3485
+2012,17,"Buddh International Circuit","Daniel Ricciardo","Toro Rosso",60,13,1,22.637
+2016,14,"Autodromo Nazionale di Monza","Marcus Ericsson","Sauber",52,16,1,25.145
+2023,12,"Circuit de Spa-Francorchamps","Charles Leclerc","Ferrari",44,3,2,23.186
+2014,4,"Shanghai International Circuit","Lewis Hamilton","Mercedes",54,1,2,23.4835
+2010,18,"AutÃ³dromo JosÃ© Carlos Pace","Jarno Trulli","Lotus",69,19,0,NA
+2019,11,"Hockenheimring","Kimi RÃ¤ikkÃ¶nen","Alfa Romeo",64,12,4,22.9087499999999
+2022,8,"Baku City Circuit","Nicholas Latifi","Williams",50,15,2,25.732
+2021,3,"AutÃ³dromo Internacional do Algarve","Valtteri Bottas","Mercedes",66,3,4,24.24
+2012,2,"Sepang International Circuit","Felipe Massa","Ferrari",56,15,4,24.6295
+2013,7,"Circuit Gilles Villeneuve","Romain Grosjean","Lotus F1",69,13,2,21.2165
+2022,10,"Silverstone Circuit","Charles Leclerc","Ferrari",52,4,2,1532.5825
+2023,17,"Losail International Circuit","Max Verstappen","Red Bull",57,1,3,28.6873333333333
+2014,6,"Circuit de Monaco","Nico HÃ¼lkenberg","Force India",77,5,1,25.714
+2020,6,"Circuit de Barcelona-Catalunya","Lando Norris","McLaren",65,10,2,21.93
+2016,17,"Suzuka Circuit","Daniil Kvyat","Toro Rosso",52,13,2,22.9665
+2020,14,"Istanbul Park","Pierre Gasly","AlphaTauri",57,13,2,23.4785
+2016,12,"Hockenheimring","Felipe Massa","Williams",36,22,2,27.4925
+2013,9,"NÃ¼rburgring","Nico HÃ¼lkenberg","Sauber",60,10,3,20.7156666666666
+2024,12,"Silverstone Circuit","Yuki Tsunoda","RB F1 Team",52,10,2,29.829
+2021,11,"Hungaroring","Lance Stroll","Aston Martin",0,19,0,NA
+2014,4,"Shanghai International Circuit","Kevin Magnussen","McLaren",53,13,2,23.1245
+2012,16,"Korean International Circuit","Fernando Alonso","Ferrari",55,3,2,20.0099999999999
+2018,3,"Shanghai International Circuit","Marcus Ericsson","Sauber",56,16,1,22.785
+2024,21,"AutÃ³dromo JosÃ© Carlos Pace","Sergio PÃ©rez","Red Bull",69,11,2,725.9535
+2019,13,"Circuit de Spa-Francorchamps","Sebastian Vettel","Ferrari",44,4,2,22.8245
+2014,5,"Circuit de Barcelona-Catalunya","Sergio PÃ©rez","Force India",65,9,2,22.3245
+2011,11,"Hungaroring","Paul di Resta","Force India",69,7,3,21.3326666666666
+2018,8,"Circuit Paul Ricard","Esteban Ocon","Force India",0,19,0,NA
+2019,3,"Shanghai International Circuit","Max Verstappen","Red Bull",56,4,2,22.7939999999999
+2017,13,"Autodromo Nazionale di Monza","Nico HÃ¼lkenberg","Renault",52,13,1,24.418
+2021,5,"Circuit de Monaco","Carlos Sainz","Ferrari",78,2,1,24.15
+2015,5,"Circuit de Barcelona-Catalunya","Nico HÃ¼lkenberg","Force India",65,15,3,22.5793333333333
+2018,6,"Circuit de Monaco","Brendon Hartley","Toro Rosso",70,19,1,24.326
+2021,21,"Jeddah Corniche Circuit","Max Verstappen","Red Bull",50,2,2,1041.983
+2020,5,"Silverstone Circuit","George Russell","Williams",51,18,3,28.4713333333333
+2019,7,"Circuit Gilles Villeneuve","Pierre Gasly","Red Bull",69,8,1,23.485
+2015,11,"Circuit de Spa-Francorchamps","Nico Rosberg","Mercedes",43,2,2,22.881
+2015,18,"AutÃ³dromo JosÃ© Carlos Pace","Valtteri Bottas","Williams",70,5,2,24.3245
+2017,20,"Yas Marina Circuit","Kimi RÃ¤ikkÃ¶nen","Ferrari",55,4,1,21.609
+2011,13,"Autodromo Nazionale di Monza","SÃ©bastien Buemi","Toro Rosso",52,10,2,24.16
+2021,13,"Circuit Park Zandvoort","Mick Schumacher","Haas F1 Team",69,18,2,30.0754999999999
+2024,5,"Shanghai International Circuit","Guanyu Zhou","Sauber",56,14,3,24.0746666666666
+2016,15,"Marina Bay Street Circuit","Fernando Alonso","McLaren",61,7,3,28.1436666666666
+2012,14,"Marina Bay Street Circuit","Lewis Hamilton","McLaren",22,24,1,29.124
+2016,11,"Hungaroring","Fernando Alonso","McLaren",69,7,2,21.9979999999999
+2020,5,"Silverstone Circuit","Carlos Sainz","McLaren",52,13,2,32.318
+2011,7,"Circuit Gilles Villeneuve","Kamui Kobayashi","Sauber",70,7,2,24.1525
+2016,10,"Silverstone Circuit","Rio Haryanto","Manor Marussia",24,19,2,30.0665
+2016,11,"Hungaroring","Daniil Kvyat","Toro Rosso",69,16,2,25.028
+2011,4,"Istanbul Park","Jarno Trulli","Lotus",57,18,3,22.7156666666666
+2015,13,"Marina Bay Street Circuit","Felipe Massa","Williams",30,19,3,28.5673333333333
+2020,14,"Istanbul Park","Daniel Ricciardo","Renault",58,10,2,23.339
+2015,2,"Sepang International Circuit","Sebastian Vettel","Ferrari",56,1,2,24.5439999999999
+2010,11,"Hockenheimring","Pedro de la Rosa","Sauber",66,14,0,NA
+2010,12,"Hungaroring","Felipe Massa","Ferrari",70,4,0,NA
+2021,5,"Circuit de Monaco","Valtteri Bottas","Mercedes",29,19,0,NA
+2018,2,"Bahrain International Circuit","Kevin Magnussen","Haas F1 Team",57,5,2,24.8675
+2014,13,"Autodromo Nazionale di Monza","Adrian Sutil","Sauber",52,15,1,26.864
+2011,9,"Silverstone Circuit","Timo Glock","Virgin",50,16,2,25.1875
+2012,9,"Silverstone Circuit","Timo Glock","Marussia",51,18,2,25.703
+2020,8,"Autodromo Nazionale di Monza","Lewis Hamilton","Mercedes",53,7,3,524.392666666666
+2014,16,"Sochi Autodrom","Esteban GutiÃ©rrez","Sauber",52,15,1,30.303
+2020,6,"Circuit de Barcelona-Catalunya","Antonio Giovinazzi","Alfa Romeo",65,16,2,22.0185
+2024,7,"Autodromo Enzo e Dino Ferrari","Lando Norris","McLaren",63,2,1,29.956
+2010,7,"Istanbul Park","Timo Glock","Virgin",55,18,0,NA
+2011,8,"Valencia Street Circuit","Rubens Barrichello","Williams",56,12,3,21.237
+2016,8,"Baku City Circuit","Lewis Hamilton","Mercedes",51,5,1,20.108
+2013,11,"Circuit de Spa-Francorchamps","Max Chilton","Marussia",42,19,3,21.7853333333333
+2023,8,"Circuit Gilles Villeneuve","Alexander Albon","Williams",70,7,1,25.064
+2019,6,"Circuit de Monaco","Robert Kubica","Williams",77,18,1,23.946
+2021,19,"AutÃ³dromo JosÃ© Carlos Pace","Charles Leclerc","Ferrari",71,5,4,20.36125
+2023,15,"Marina Bay Street Circuit","Lance Stroll","Aston Martin",0,20,0,NA
+2021,13,"Circuit Park Zandvoort","Robert Kubica","Alfa Romeo",70,15,1,19.708
+2017,3,"Bahrain International Circuit","Daniil Kvyat","Toro Rosso",56,12,2,25.225
+2012,11,"Hungaroring","Nico Rosberg","Mercedes",69,10,2,20.492
+2016,21,"Yas Marina Circuit","Kevin Magnussen","Renault",5,22,1,27.068
+2016,11,"Hungaroring","Kimi RÃ¤ikkÃ¶nen","Ferrari",70,6,2,21.904
+2023,8,"Circuit Gilles Villeneuve","Valtteri Bottas","Alfa Romeo",70,10,1,24.038
+2019,15,"Marina Bay Street Circuit","Kevin Magnussen","Haas F1 Team",61,17,2,30.1595
+2020,17,"Yas Marina Circuit","Lando Norris","McLaren",55,5,1,21.84
+2018,15,"Marina Bay Street Circuit","Sebastian Vettel","Ferrari",61,3,1,28.722
+2019,5,"Circuit de Barcelona-Catalunya","Charles Leclerc","Ferrari",66,5,2,22.642
+2017,6,"Circuit de Monaco","Esteban Ocon","Force India",78,12,3,24.479
+2015,1,"Albert Park Grand Prix Circuit","Max Verstappen","Toro Rosso",32,13,1,23.532
+2018,5,"Circuit de Barcelona-Catalunya","Sergio PÃ©rez","Force India",64,9,2,22.34
+2012,10,"Hockenheimring","Narain Karthikeyan","HRT",64,23,2,19.4585
+2018,6,"Circuit de Monaco","Nico HÃ¼lkenberg","Renault",78,8,1,25.213
+2023,8,"Circuit Gilles Villeneuve","Nyck de Vries","AlphaTauri",69,18,2,24.373
+2018,7,"Circuit Gilles Villeneuve","Sebastian Vettel","Ferrari",68,1,1,23.529
+2016,21,"Yas Marina Circuit","Daniel Ricciardo","Red Bull",55,5,2,21.926
+2020,7,"Circuit de Spa-Francorchamps","Nicholas Latifi","Williams",44,16,2,23.5045
+2019,8,"Circuit Paul Ricard","Pierre Gasly","Red Bull",52,10,1,30.228
+2020,17,"Yas Marina Circuit","Kevin Magnussen","Haas F1 Team",54,18,2,22.906
+2023,8,"Circuit Gilles Villeneuve","Carlos Sainz","Ferrari",70,5,1,24.133
+2017,10,"Silverstone Circuit","Daniil Kvyat","Toro Rosso",50,15,3,32.3543333333333
+2015,3,"Shanghai International Circuit","Felipe Massa","Williams",56,5,2,23.231
+2013,10,"Hungaroring","Esteban GutiÃ©rrez","Sauber",28,21,1,22.425
+2019,21,"Yas Marina Circuit","Lance Stroll","Racing Point",45,20,2,25.31
+2023,1,"Bahrain International Circuit","Carlos Sainz","Ferrari",57,4,2,24.3635
+2019,15,"Marina Bay Street Circuit","Sebastian Vettel","Ferrari",61,1,1,29.384
+2012,16,"Korean International Circuit","Pedro de la Rosa","HRT",16,21,0,NA
+2024,23,"Losail International Circuit","Lance Stroll","Aston Martin",8,18,2,35.7285
+2013,1,"Albert Park Grand Prix Circuit","Valtteri Bottas","Williams",57,14,3,23.601
+2017,7,"Circuit Gilles Villeneuve","Felipe Massa","Williams",0,19,0,NA
+2024,24,"Yas Marina Circuit","Sergio PÃ©rez","Red Bull",0,20,0,NA
+2021,2,"Autodromo Enzo e Dino Ferrari","Yuki Tsunoda","AlphaTauri",63,12,3,528.453333333333
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Yuki Tsunoda","AlphaTauri",71,12,2,624.089
+2019,7,"Circuit Gilles Villeneuve","Valtteri Bottas","Mercedes",70,4,2,23.725
+2020,17,"Yas Marina Circuit","Pietro Fittipaldi","Haas F1 Team",53,19,3,26.0156666666666
+2010,1,"Bahrain International Circuit","Felipe Massa","Ferrari",49,2,0,NA
+2011,9,"Silverstone Circuit","Jarno Trulli","Lotus",10,23,0,NA
+2022,9,"Circuit Gilles Villeneuve","Lance Stroll","Aston Martin",70,10,1,25.252
+2017,12,"Circuit de Spa-Francorchamps","Daniel Ricciardo","Red Bull",44,3,2,23.04
+2011,14,"Marina Bay Street Circuit","Mark Webber","Red Bull",61,3,3,30.6929999999999
+2011,12,"Circuit de Spa-Francorchamps","Daniel Ricciardo","HRT",13,21,1,23.78
+2015,6,"Circuit de Monaco","Sebastian Vettel","Ferrari",78,2,1,24.851
+2022,3,"Albert Park Grand Prix Circuit","Yuki Tsunoda","AlphaTauri",57,15,1,18.443
+2011,11,"Hungaroring","Nico Rosberg","Mercedes",69,9,4,21.12825
+2011,9,"Silverstone Circuit","Kamui Kobayashi","Sauber",23,22,2,29.9994999999999
+2023,9,"Red Bull Ring","Carlos Sainz","Ferrari",71,6,3,23.7486666666666
+2020,13,"Autodromo Enzo e Dino Ferrari","Daniel Ricciardo","Renault",63,3,1,30.204
+2014,4,"Shanghai International Circuit","Jenson Button","McLaren",53,11,2,22.478
+2023,22,"Yas Marina Circuit","Fernando Alonso","Aston Martin",58,7,2,22.1515
+2017,11,"Hungaroring","Kevin Magnussen","Haas F1 Team",69,13,1,22.684
+2019,11,"Hockenheimring","Robert Kubica","Williams",64,10,5,20.8116
+2022,3,"Albert Park Grand Prix Circuit","Mick Schumacher","Haas F1 Team",57,13,1,19.039
+2016,20,"AutÃ³dromo JosÃ© Carlos Pace","Nico Rosberg","Mercedes",71,2,2,1745.6855
+2012,14,"Marina Bay Street Circuit","Sebastian Vettel","Red Bull",59,1,2,30.127
+2023,18,"Circuit of the Americas","Yuki Tsunoda","AlphaTauri",56,8,3,23.9836666666666
+2014,7,"Circuit Gilles Villeneuve","Sebastian Vettel","Red Bull",70,3,2,23.622
+2019,20,"AutÃ³dromo JosÃ© Carlos Pace","Valtteri Bottas","Mercedes",51,20,2,23.179
+2011,13,"Autodromo Nazionale di Monza","Jaime Alguersuari","Toro Rosso",52,7,2,22.1334999999999
+2022,17,"Marina Bay Street Circuit","Max Verstappen","Red Bull",59,7,2,29.591
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Daniel Ricciardo","AlphaTauri",71,7,2,619.771
+2011,1,"Albert Park Grand Prix Circuit","Felipe Massa","Ferrari",58,7,3,24.1456666666666
+2012,18,"Yas Marina Circuit","Pedro de la Rosa","HRT",55,17,1,22.272
+2014,15,"Suzuka Circuit","Kevin Magnussen","McLaren",43,14,5,248.3436
+2020,14,"Istanbul Park","Sebastian Vettel","Ferrari",58,3,2,24.7115
+2019,5,"Circuit de Barcelona-Catalunya","Lewis Hamilton","Mercedes",66,1,2,22.3879999999999
+2022,1,"Bahrain International Circuit","Lewis Hamilton","Mercedes",57,3,3,25.5253333333333
+2010,10,"Silverstone Circuit","Michael Schumacher","Mercedes",52,9,0,NA
+2018,10,"Silverstone Circuit","Fernando Alonso","McLaren",52,8,2,28.377
+2012,9,"Silverstone Circuit","Sergio PÃ©rez","Sauber",11,22,1,25.192
+2015,1,"Albert Park Grand Prix Circuit","Nico Rosberg","Mercedes",58,2,1,22.105
+2020,15,"Bahrain International Circuit","Valtteri Bottas","Mercedes",57,8,4,308.387499999999
+2018,14,"Autodromo Nazionale di Monza","Daniel Ricciardo","Red Bull",23,17,1,24.805
+2024,8,"Circuit de Monaco","Lando Norris","McLaren",78,4,1,2365.538
+2023,9,"Red Bull Ring","Pierre Gasly","Alpine F1 Team",71,10,3,21.9993333333333
+2018,10,"Silverstone Circuit","Sebastian Vettel","Ferrari",52,1,2,28.4255
+2017,1,"Albert Park Grand Prix Circuit","Fernando Alonso","McLaren",50,14,1,22.484
+2014,2,"Sepang International Circuit","Adrian Sutil","Sauber",32,18,2,25.7455
+2013,15,"Suzuka Circuit","Jenson Button","McLaren",53,9,3,24.2766666666666
+2018,9,"Red Bull Ring","Marcus Ericsson","Sauber",70,10,1,21.519
+2012,14,"Marina Bay Street Circuit","Romain Grosjean","Lotus F1",59,7,2,31.9165
+2012,9,"Silverstone Circuit","Kimi RÃ¤ikkÃ¶nen","Lotus F1",52,5,2,25.726
+2014,7,"Circuit Gilles Villeneuve","Felipe Massa","Williams",69,12,2,25.9805
+2019,19,"Circuit of the Americas","Daniil Kvyat","Toro Rosso",55,12,2,25.6385
+2019,4,"Baku City Circuit","Charles Leclerc","Ferrari",51,5,2,20.1195
+2024,4,"Suzuka Circuit","Valtteri Bottas","Sauber",52,14,3,544.437333333333
+2010,3,"Sepang International Circuit","Sebastian Vettel","Red Bull",56,1,0,NA
+2017,8,"Baku City Circuit","Kimi RÃ¤ikkÃ¶nen","Ferrari",46,14,4,409.26925
+2010,7,"Istanbul Park","Jaime Alguersuari","Toro Rosso",58,12,0,NA
+2015,6,"Circuit de Monaco","Sergio PÃ©rez","Force India",78,7,2,24.926
+2013,10,"Hungaroring","Lewis Hamilton","Mercedes",70,1,3,21.81
+2017,13,"Autodromo Nazionale di Monza","Lewis Hamilton","Mercedes",53,1,1,23.725
+2015,1,"Albert Park Grand Prix Circuit","Lewis Hamilton","Mercedes",58,1,1,22.295
+2020,5,"Silverstone Circuit","Pierre Gasly","AlphaTauri",52,11,2,28.331
+2019,19,"Circuit of the Americas","Lando Norris","McLaren",56,7,2,25.227
+2016,8,"Baku City Circuit","Rio Haryanto","Manor Marussia",49,18,1,33.405
+2015,2,"Sepang International Circuit","Lewis Hamilton","Mercedes",56,2,3,24.956
+2024,1,"Bahrain International Circuit","Sergio PÃ©rez","Red Bull",57,2,2,24.5394999999999
+2017,7,"Circuit Gilles Villeneuve","Nico HÃ¼lkenberg","Renault",70,8,1,26.764
+2016,3,"Shanghai International Circuit","Nico HÃ¼lkenberg","Force India",55,15,4,25.9775
+2016,5,"Circuit de Barcelona-Catalunya","Daniil Kvyat","Toro Rosso",65,10,3,22.76
+2022,7,"Circuit de Monaco","Valtteri Bottas","Alfa Romeo",64,9,2,606.282
+2018,13,"Circuit de Spa-Francorchamps","Sebastian Vettel","Ferrari",44,1,2,20.9175
+2015,5,"Circuit de Barcelona-Catalunya","Sebastian Vettel","Ferrari",66,3,2,21.799
+2019,20,"AutÃ³dromo JosÃ© Carlos Pace","Lando Norris","McLaren",71,8,2,23.368
+2021,19,"AutÃ³dromo JosÃ© Carlos Pace","Carlos Sainz","Ferrari",71,6,4,20.72475
+2021,10,"Silverstone Circuit","Pierre Gasly","AlphaTauri",52,11,3,708.036333333333
+2016,1,"Albert Park Grand Prix Circuit","Sebastian Vettel","Ferrari",57,3,3,378.399666666666
+2019,5,"Circuit de Barcelona-Catalunya","Romain Grosjean","Haas F1 Team",66,10,2,22.5555
+2021,19,"AutÃ³dromo JosÃ© Carlos Pace","Mick Schumacher","Haas F1 Team",69,18,5,25.5692
+2019,4,"Baku City Circuit","Lando Norris","McLaren",51,8,2,20.9495
+2013,19,"AutÃ³dromo JosÃ© Carlos Pace","Jean-Ã‰ric Vergne","Toro Rosso",70,15,3,23.6963333333333
+2014,6,"Circuit de Monaco","Daniil Kvyat","Toro Rosso",10,19,0,NA
+2012,14,"Marina Bay Street Circuit","Kamui Kobayashi","Sauber",59,13,3,32.5603333333333
+2024,23,"Losail International Circuit","Oscar Piastri","McLaren",57,3,3,26.6703333333333
+2017,12,"Circuit de Spa-Francorchamps","Esteban Ocon","Force India",44,9,3,25.4033333333333
+2012,4,"Bahrain International Circuit","Sebastian Vettel","Red Bull",57,1,3,22.1779999999999
+2015,14,"Suzuka Circuit","Fernando Alonso","McLaren",52,11,2,23.7035
+2023,22,"Yas Marina Circuit","Lance Stroll","Aston Martin",58,10,2,21.7665
+2021,5,"Circuit de Monaco","Sergio PÃ©rez","Red Bull",78,4,1,24.548
+2011,4,"Istanbul Park","Sergio PÃ©rez","Sauber",57,14,4,24.06125
+2023,4,"Baku City Circuit","Alexander Albon","Williams",51,12,1,21.103
+2024,2,"Jeddah Corniche Circuit","Lance Stroll","Aston Martin",5,19,0,NA
+2021,19,"AutÃ³dromo JosÃ© Carlos Pace","Nicholas Latifi","Williams",70,16,4,20.7077499999999
+2018,9,"Red Bull Ring","Lance Stroll","Williams",69,14,2,22.24
+2022,8,"Baku City Circuit","Daniel Ricciardo","McLaren",51,8,1,21.794
+2022,13,"Hungaroring","Sergio PÃ©rez","Red Bull",70,5,2,21.1425
+2014,8,"Red Bull Ring","Jenson Button","McLaren",71,11,2,21.3735
+2020,10,"Sochi Autodrom","Romain Grosjean","Haas F1 Team",52,17,2,30.021
+2023,15,"Marina Bay Street Circuit","George Russell","Mercedes",61,16,2,30.0075
+2016,13,"Circuit de Spa-Francorchamps","Valtteri Bottas","Williams",44,8,3,347.612
+2023,7,"Circuit de Barcelona-Catalunya","Carlos Sainz","Ferrari",66,5,2,22.348
+2013,11,"Circuit de Spa-Francorchamps","Nico HÃ¼lkenberg","Sauber",44,13,2,23.7765
+2014,13,"Autodromo Nazionale di Monza","Daniil Kvyat","Toro Rosso",53,11,1,24.651
+2023,20,"AutÃ³dromo JosÃ© Carlos Pace","Kevin Magnussen","Haas F1 Team",0,18,0,NA
+2014,13,"Autodromo Nazionale di Monza","Marcus Ericsson","Caterham",51,20,1,28.685
+2017,16,"Suzuka Circuit","Max Verstappen","Red Bull",53,2,1,22.62
+2021,16,"Istanbul Park","Sebastian Vettel","Aston Martin",57,18,2,23.5069999999999
+2013,5,"Circuit de Barcelona-Catalunya","Jenson Button","McLaren",66,8,3,19.0986666666666
+2011,18,"Yas Marina Circuit","Mark Webber","Red Bull",55,4,3,21.569
+2010,16,"Suzuka Circuit","Sakon Yamamoto","HRT",50,16,0,NA
+2016,13,"Circuit de Spa-Francorchamps","Felipe Massa","Williams",44,10,3,348.554333333333
+2010,12,"Hungaroring","Timo Glock","Virgin",67,16,0,NA
+2012,3,"Shanghai International Circuit","Pedro de la Rosa","HRT",55,21,2,23.561
+2023,1,"Bahrain International Circuit","George Russell","Mercedes",57,7,2,25.734
+2011,11,"Hungaroring","JÃ©rÃ´me d'Ambrosio","Virgin",65,19,4,29.643
+2022,14,"Circuit de Spa-Francorchamps","Sebastian Vettel","Aston Martin",44,8,2,23.0275
+2012,20,"AutÃ³dromo JosÃ© Carlos Pace","Mark Webber","Red Bull",71,4,3,21.7883333333333
+2014,1,"Albert Park Grand Prix Circuit","Romain Grosjean","Lotus F1",43,15,2,19.7595
+2011,7,"Circuit Gilles Villeneuve","Vitaly Petrov","Renault",70,5,2,23.9805
+2014,1,"Albert Park Grand Prix Circuit","Sebastian Vettel","Red Bull",3,18,0,NA
+2017,16,"Suzuka Circuit","Lance Stroll","Williams",45,16,2,23.1055
+2019,3,"Shanghai International Circuit","Daniil Kvyat","Toro Rosso",41,19,3,28.8376666666666
+2019,8,"Circuit Paul Ricard","Alexander Albon","Toro Rosso",52,15,1,30.279
+2016,10,"Silverstone Circuit","Romain Grosjean","Haas F1 Team",17,20,2,31.257
+2021,6,"Baku City Circuit","Fernando Alonso","Alpine F1 Team",51,6,4,517.52725
+2024,10,"Circuit de Barcelona-Catalunya","Charles Leclerc","Ferrari",66,5,2,21.942
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Logan Sargeant","Williams",70,16,2,625.8315
+2019,19,"Circuit of the Americas","Kevin Magnussen","Haas F1 Team",52,18,2,24.83
+2012,1,"Albert Park Grand Prix Circuit","Bruno Senna","Williams",52,16,3,26.4213333333333
+2012,3,"Shanghai International Circuit","Vitaly Petrov","Caterham",55,18,2,21.929
+2016,18,"Circuit of the Americas","Marcus Ericsson","Sauber",55,14,1,25.229
+2021,6,"Baku City Circuit","Valtteri Bottas","Mercedes",51,12,3,692.310333333333
+2022,22,"Yas Marina Circuit","Max Verstappen","Red Bull",58,1,1,22.735
+2018,8,"Circuit Paul Ricard","Lance Stroll","Williams",48,17,1,26.576
+2012,7,"Circuit Gilles Villeneuve","Michael Schumacher","Mercedes",43,22,2,22.1655
+2015,18,"AutÃ³dromo JosÃ© Carlos Pace","Daniil Kvyat","Red Bull",70,7,2,23.8925
+2013,12,"Autodromo Nazionale di Monza","Esteban GutiÃ©rrez","Sauber",53,13,1,24.668
+2016,21,"Yas Marina Circuit","Nico Rosberg","Mercedes",55,2,2,22.4855
+2017,14,"Marina Bay Street Circuit","Kimi RÃ¤ikkÃ¶nen","Ferrari",0,20,0,NA
+2023,22,"Yas Marina Circuit","Lando Norris","McLaren",58,5,2,22.7464999999999
+2024,16,"Autodromo Nazionale di Monza","Max Verstappen","Red Bull",53,6,2,26.174
+2018,17,"Suzuka Circuit","Sebastian Vettel","Ferrari",53,6,1,22.748
+2016,4,"Sochi Autodrom","Marcus Ericsson","Sauber",52,14,2,30.481
+2019,10,"Silverstone Circuit","Charles Leclerc","Ferrari",52,3,2,28.453
+2018,11,"Hockenheimring","Marcus Ericsson","Sauber",67,9,1,18.84
+2013,2,"Sepang International Circuit","Pastor Maldonado","Williams",45,19,3,26.667
+2021,4,"Circuit de Barcelona-Catalunya","Nikita Mazepin","Haas F1 Team",64,19,2,22.7999999999999
+2015,2,"Sepang International Circuit","Roberto Merhi","Manor Marussia",53,15,3,27.9153333333333
+2014,15,"Suzuka Circuit","Sebastian Vettel","Red Bull",44,3,3,394.061666666666
+2018,14,"Autodromo Nazionale di Monza","Pierre Gasly","Toro Rosso",52,14,1,27.792
+2010,14,"Autodromo Nazionale di Monza","Lewis Hamilton","McLaren",0,23,0,NA
+2017,4,"Sochi Autodrom","Valtteri Bottas","Mercedes",52,1,1,29.356
+2012,15,"Suzuka Circuit","Fernando Alonso","Ferrari",0,23,0,NA
+2012,11,"Hungaroring","Pedro de la Rosa","HRT",66,22,2,22.1045
+2022,6,"Circuit de Barcelona-Catalunya","Carlos Sainz","Ferrari",66,4,3,22.1699999999999
+2022,4,"Autodromo Enzo e Dino Ferrari","Lando Norris","McLaren",63,3,1,30.07
+2021,8,"Red Bull Ring","Max Verstappen","Red Bull",71,1,1,20.936
+2012,3,"Shanghai International Circuit","Heikki Kovalainen","Caterham",53,23,3,27.689
+2020,17,"Yas Marina Circuit","Pierre Gasly","AlphaTauri",55,8,1,22
+2019,16,"Sochi Autodrom","Lewis Hamilton","Mercedes",53,1,1,29.751
+2012,14,"Marina Bay Street Circuit","Mark Webber","Red Bull",59,11,3,29.3283333333333
+2010,4,"Shanghai International Circuit","Kamui Kobayashi","Sauber",0,22,0,NA
+2015,9,"Silverstone Circuit","Sebastian Vettel","Ferrari",52,3,2,29.311
+2021,20,"Losail International Circuit","Daniel Ricciardo","McLaren",56,12,1,25.562
+2023,15,"Marina Bay Street Circuit","Nico HÃ¼lkenberg","Haas F1 Team",62,13,1,35.497
+2014,11,"Hungaroring","Felipe Massa","Williams",70,5,3,22.4133333333333
+2017,5,"Circuit de Barcelona-Catalunya","Daniil Kvyat","Toro Rosso",65,9,2,22.176
+2015,7,"Circuit Gilles Villeneuve","Will Stevens","Manor Marussia",66,17,1,30.807
+2021,21,"Jeddah Corniche Circuit","Fernando Alonso","Alpine F1 Team",49,13,4,540.7945
+2023,22,"Yas Marina Circuit","Valtteri Bottas","Alfa Romeo",57,19,1,22.665
+2011,1,"Albert Park Grand Prix Circuit","Nico Rosberg","Mercedes",22,17,1,23.716
+2012,20,"AutÃ³dromo JosÃ© Carlos Pace","Fernando Alonso","Ferrari",71,2,3,22.4446666666666
+2021,15,"Sochi Autodrom","Kimi RÃ¤ikkÃ¶nen","Alfa Romeo",53,8,2,30.1165
+2012,15,"Suzuka Circuit","Nico HÃ¼lkenberg","Force India",53,7,2,21.3475
+2022,21,"AutÃ³dromo JosÃ© Carlos Pace","Valtteri Bottas","Alfa Romeo",71,9,2,24.262
+2017,7,"Circuit Gilles Villeneuve","Jolyon Palmer","Renault",69,11,1,24.423
+2016,6,"Circuit de Monaco","Daniel Ricciardo","Red Bull",78,2,2,30.1905
+2018,19,"AutÃ³dromo Hermanos RodrÃ­guez","Kimi RÃ¤ikkÃ¶nen","Ferrari",71,3,1,22.017
+2011,7,"Circuit Gilles Villeneuve","Jenson Button","McLaren",70,1,6,23.5111666666666
+2024,8,"Circuit de Monaco","Carlos Sainz","Ferrari",78,3,1,2327.072
+2016,4,"Sochi Autodrom","Felipe Massa","Williams",53,5,2,29.808
+2014,16,"Sochi Autodrom","Felipe Massa","Williams",53,11,2,30.095
+2011,13,"Autodromo Nazionale di Monza","Pastor Maldonado","Williams",52,11,2,22.8385
+2017,18,"AutÃ³dromo Hermanos RodrÃ­guez","Daniel Ricciardo","Red Bull",5,20,0,NA
+2012,16,"Korean International Circuit","Lewis Hamilton","McLaren",55,10,3,19.954
+2019,7,"Circuit Gilles Villeneuve","Lance Stroll","Racing Point",69,9,1,23.727
+2012,13,"Autodromo Nazionale di Monza","Paul di Resta","Force India",53,8,1,22.19
+2021,16,"Istanbul Park","Max Verstappen","Red Bull",58,2,1,22.442
+2013,1,"Albert Park Grand Prix Circuit","Nico HÃ¼lkenberg","Sauber",0,22,0,NA
+2014,1,"Albert Park Grand Prix Circuit","Max Chilton","Marussia",55,13,2,23.851
+2010,9,"Valencia Street Circuit","Robert Kubica","Renault",57,5,0,NA
+2013,13,"Marina Bay Street Circuit","Daniel Ricciardo","Toro Rosso",23,22,1,32.097
+2012,13,"Autodromo Nazionale di Monza","Charles Pic","Marussia",52,16,2,23.0425
+2024,10,"Circuit de Barcelona-Catalunya","Lewis Hamilton","Mercedes",66,3,2,21.7215
+2012,13,"Autodromo Nazionale di Monza","Timo Glock","Marussia",52,17,2,25.664
+2023,2,"Jeddah Corniche Circuit","Esteban Ocon","Alpine F1 Team",50,8,1,20.762
+2014,6,"Circuit de Monaco","Kevin Magnussen","McLaren",77,10,1,28.943
+2012,7,"Circuit Gilles Villeneuve","Bruno Senna","Williams",69,17,1,22.781
+2022,4,"Autodromo Enzo e Dino Ferrari","Valtteri Bottas","Alfa Romeo",63,5,1,40.957
+2018,20,"AutÃ³dromo JosÃ© Carlos Pace","Daniel Ricciardo","Red Bull",71,4,1,23.3
+2018,19,"AutÃ³dromo Hermanos RodrÃ­guez","Sebastian Vettel","Ferrari",71,2,2,22.2175
+2022,21,"AutÃ³dromo JosÃ© Carlos Pace","Daniel Ricciardo","McLaren",0,20,0,NA
+2010,6,"Circuit de Monaco","Michael Schumacher","Mercedes",78,12,0,NA
+2013,10,"Hungaroring","Daniel Ricciardo","Toro Rosso",69,13,2,23.0144999999999
+2019,21,"Yas Marina Circuit","Alexander Albon","Red Bull",55,6,1,22.028
+2014,14,"Marina Bay Street Circuit","Felipe Massa","Williams",60,5,2,29.292
+2016,18,"Circuit of the Americas","Jolyon Palmer","Renault",55,13,2,24.4185
+2012,8,"Valencia Street Circuit","Michael Schumacher","Mercedes",57,3,2,20.259
+2016,8,"Baku City Circuit","Nico Rosberg","Mercedes",51,1,1,20.058
+2013,2,"Sepang International Circuit","Charles Pic","Caterham",55,14,4,29.165
+2017,9,"Red Bull Ring","Carlos Sainz","Toro Rosso",44,17,1,21.659
+2010,10,"Silverstone Circuit","SÃ©bastien Buemi","Toro Rosso",52,12,0,NA
+2014,11,"Hungaroring","Adrian Sutil","Sauber",70,11,2,27.228
+2013,10,"Hungaroring","Sebastian Vettel","Red Bull",70,3,3,21.624
+2023,14,"Autodromo Nazionale di Monza","Carlos Sainz","Ferrari",51,3,1,25.183
+2023,8,"Circuit Gilles Villeneuve","Fernando Alonso","Aston Martin",70,2,2,23.9795
+2012,12,"Circuit de Spa-Francorchamps","Fernando Alonso","Ferrari",0,22,0,NA
+2017,10,"Silverstone Circuit","Sergio PÃ©rez","Force India",50,9,1,28.942
+2019,12,"Hungaroring","Max Verstappen","Red Bull",70,2,2,21.4345
+2024,22,"Las Vegas Strip Street Circuit","Pierre Gasly","Alpine F1 Team",15,20,1,22.179
+2016,8,"Baku City Circuit","Sebastian Vettel","Ferrari",51,2,1,20.422
+2020,14,"Istanbul Park","Antonio Giovinazzi","Alfa Romeo",11,20,1,25.432
+2014,7,"Circuit Gilles Villeneuve","Kamui Kobayashi","Caterham",23,18,0,NA
+2021,12,"Circuit de Spa-Francorchamps","Pierre Gasly","AlphaTauri",1,6,0,NA
+2018,11,"Hockenheimring","Kevin Magnussen","Haas F1 Team",67,11,3,27.432
+2011,16,"Korean International Circuit","Fernando Alonso","Ferrari",55,5,2,20.8085
+2016,6,"Circuit de Monaco","Valtteri Bottas","Williams",77,12,3,25.8383333333333
+2013,18,"Circuit of the Americas","Valtteri Bottas","Williams",56,8,1,25.014
+2011,11,"Hungaroring","Vitaly Petrov","Renault",69,12,4,23.172
+2013,5,"Circuit de Barcelona-Catalunya","Max Chilton","Marussia",64,19,3,22.7386666666666
+2016,17,"Suzuka Circuit","Daniel Ricciardo","Red Bull",53,6,2,24.4285
+2022,11,"Red Bull Ring","Valtteri Bottas","Alfa Romeo",70,11,2,23.4775
+2017,6,"Circuit de Monaco","Kimi RÃ¤ikkÃ¶nen","Ferrari",78,2,1,24.833
+2015,17,"AutÃ³dromo Hermanos RodrÃ­guez","Max Verstappen","Toro Rosso",71,9,2,22.787
+2015,3,"Shanghai International Circuit","Sergio PÃ©rez","Force India",55,11,3,23.1036666666666
+2010,5,"Circuit de Barcelona-Catalunya","Lewis Hamilton","McLaren",64,14,0,NA
+2012,10,"Hockenheimring","Pastor Maldonado","Williams",66,15,3,18.9803333333333
+2011,7,"Circuit Gilles Villeneuve","Pastor Maldonado","Williams",61,19,5,25.5016
+2024,22,"Las Vegas Strip Street Circuit","Kevin Magnussen","Haas F1 Team",50,12,1,21.963
+2024,22,"Las Vegas Strip Street Circuit","Valtteri Bottas","Sauber",49,18,2,22.222
+2010,2,"Albert Park Grand Prix Circuit","Felipe Massa","Ferrari",58,3,0,NA
+2022,14,"Circuit de Spa-Francorchamps","Pierre Gasly","AlphaTauri",44,9,2,22.6995
+2011,6,"Circuit de Monaco","Vitantonio Liuzzi","HRT",75,16,1,28.298
+2012,10,"Hockenheimring","Sergio PÃ©rez","Sauber",67,6,2,18.171
+2013,17,"Yas Marina Circuit","Sergio PÃ©rez","McLaren",55,9,2,21.4365
+2020,17,"Yas Marina Circuit","Carlos Sainz","McLaren",55,6,1,22.14
+2016,15,"Marina Bay Street Circuit","Jolyon Palmer","Renault",60,15,3,27.6206666666666
+2017,2,"Shanghai International Circuit","Stoffel Vandoorne","McLaren",17,18,4,19.2645
+2012,18,"Yas Marina Circuit","Lewis Hamilton","McLaren",19,21,0,NA
+2022,20,"AutÃ³dromo Hermanos RodrÃ­guez","Lewis Hamilton","Mercedes",71,2,1,23.194
+2021,17,"Circuit of the Americas","Yuki Tsunoda","AlphaTauri",55,9,2,23.6655
+2024,14,"Circuit de Spa-Francorchamps","Kevin Magnussen","Haas F1 Team",44,14,1,23.619
+2020,4,"Silverstone Circuit","Esteban Ocon","Renault",52,6,1,30.768
+2022,21,"AutÃ³dromo JosÃ© Carlos Pace","Esteban Ocon","Alpine F1 Team",71,8,2,24.1565
+2018,21,"Yas Marina Circuit","Romain Grosjean","Haas F1 Team",54,9,1,22.354
+2018,11,"Hockenheimring","Lewis Hamilton","Mercedes",67,1,1,18.978
+2015,17,"AutÃ³dromo Hermanos RodrÃ­guez","Felipe Massa","Williams",71,6,2,22.9675
+2024,1,"Bahrain International Circuit","Lance Stroll","Aston Martin",57,10,2,24.4815
+2017,18,"AutÃ³dromo Hermanos RodrÃ­guez","Stoffel Vandoorne","McLaren",70,12,1,28.044
+2022,21,"AutÃ³dromo JosÃ© Carlos Pace","Lance Stroll","Aston Martin",71,10,2,23.6165
+2014,16,"Sochi Autodrom","Sebastian Vettel","Red Bull",53,8,1,30.355
+2013,16,"Buddh International Circuit","Pastor Maldonado","Williams",60,12,2,25.921
+2018,4,"Baku City Circuit","Kevin Magnussen","Haas F1 Team",51,13,2,28.6929999999999
+2012,5,"Circuit de Barcelona-Catalunya","Jean-Ã‰ric Vergne","Toro Rosso",65,12,3,21.1643333333333
+2012,14,"Marina Bay Street Circuit","Timo Glock","Marussia",59,12,2,31.496
+2024,22,"Las Vegas Strip Street Circuit","Lance Stroll","Aston Martin",50,15,2,28.2255
+2020,4,"Silverstone Circuit","Nico HÃ¼lkenberg","Racing Point",0,20,0,NA
+2013,7,"Circuit Gilles Villeneuve","Sergio PÃ©rez","McLaren",69,11,2,20.616
+2013,11,"Circuit de Spa-Francorchamps","Nico Rosberg","Mercedes",44,4,2,23.308
+2019,4,"Baku City Circuit","Alexander Albon","Toro Rosso",50,11,1,20.72
+2023,18,"Circuit of the Americas","Esteban Ocon","Alpine F1 Team",6,18,0,NA
+2017,1,"Albert Park Grand Prix Circuit","Marcus Ericsson","Sauber",21,18,0,NA
+2022,14,"Circuit de Spa-Francorchamps","Esteban Ocon","Alpine F1 Team",44,7,2,23.5009999999999
+2021,11,"Hungaroring","Lewis Hamilton","Mercedes",70,2,4,378.4285
+2024,9,"Circuit Gilles Villeneuve","Carlos Sainz","Ferrari",52,16,2,25.8755
+2013,13,"Marina Bay Street Circuit","Mark Webber","Red Bull",60,15,2,28.97
+2021,6,"Baku City Circuit","Max Verstappen","Red Bull",45,18,1,19.769
+2012,1,"Albert Park Grand Prix Circuit","Pastor Maldonado","Williams",57,13,2,23.2965
+2024,8,"Circuit de Monaco","Guanyu Zhou","Sauber",76,16,2,1205.3905
+2023,15,"Marina Bay Street Circuit","Liam Lawson","AlphaTauri",62,9,1,32.348
+2019,19,"Circuit of the Americas","George Russell","Williams",54,17,2,26.225
+2023,12,"Circuit de Spa-Francorchamps","Sergio PÃ©rez","Red Bull",44,2,2,23.197
+2012,15,"Suzuka Circuit","Kamui Kobayashi","Sauber",53,3,2,20.7725
+2024,1,"Bahrain International Circuit","George Russell","Mercedes",57,5,2,24.822
+2019,16,"Sochi Autodrom","George Russell","Williams",27,17,1,29.857
+2021,14,"Autodromo Nazionale di Monza","Pierre Gasly","AlphaTauri",3,19,0,NA
+2022,13,"Hungaroring","Kevin Magnussen","Haas F1 Team",69,16,3,25.3326666666666
+2012,18,"Yas Marina Circuit","Heikki Kovalainen","Caterham",55,13,1,23.032
+2020,12,"AutÃ³dromo Internacional do Algarve","Carlos Sainz","McLaren",65,6,1,27.299
+2023,19,"AutÃ³dromo Hermanos RodrÃ­guez","Alexander Albon","Williams",71,9,2,625.83
+2017,3,"Bahrain International Circuit","Sebastian Vettel","Ferrari",57,1,2,24.508
+2022,7,"Circuit de Monaco","Kevin Magnussen","Haas F1 Team",19,20,0,NA
+2022,8,"Baku City Circuit","Carlos Sainz","Ferrari",8,20,0,NA
+2021,6,"Baku City Circuit","Lando Norris","McLaren",51,5,3,682.269333333333
+2011,16,"Korean International Circuit","Paul di Resta","Force India",55,10,2,21.5675
+2021,20,"Losail International Circuit","George Russell","Williams",55,17,2,30.5634999999999
